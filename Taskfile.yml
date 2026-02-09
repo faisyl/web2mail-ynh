@@ -1,0 +1,12 @@
+version: '3'
+
+tasks:
+  lint:
+    desc: Lint YunoHost packaging
+    cmds:
+      - yunohost app check
+
+  test-install:
+    desc: Test installation (requires YunoHost environment)
+    cmds:
+      - yunohost app install .
