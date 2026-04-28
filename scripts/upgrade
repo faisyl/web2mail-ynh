@@ -26,6 +26,18 @@ if [ -z "$current_skip_verify" ]; then
 fi
 
 #=================================================
+# MIGRATION: INITIALIZE DOMAIN SLOT SETTINGS
+#=================================================
+for i in 1 2 3 4 5; do
+    if [ -z "$(ynh_app_setting_get --app="$app" --key="domain_$i")" ]; then
+        ynh_app_setting_set --app="$app" --key="domain_$i" --value=""
+    fi
+    if [ -z "$(ynh_app_setting_get --app="$app" --key="webhook_key_$i")" ]; then
+        ynh_app_setting_set --app="$app" --key="webhook_key_$i" --value=""
+    fi
+done
+
+#=================================================
 # GENERATE DOMAIN KEYS ENV FILE
 #=================================================
 generate_domain_keys_env

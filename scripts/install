@@ -17,6 +17,16 @@ ynh_app_setting_set --app="$app" --key=smtp_port --value="$smtp_port"
 ynh_app_setting_set --app="$app" --key=smtp_user --value="$smtp_user"
 ynh_app_setting_set --app="$app" --key=smtp_pass --value="$smtp_pass"
 ynh_app_setting_set --app="$app" --key=smtp_skip_verify --value="$smtp_skip_verify"
+ynh_app_setting_set --app="$app" --key=domain_1 --value=""
+ynh_app_setting_set --app="$app" --key=webhook_key_1 --value=""
+ynh_app_setting_set --app="$app" --key=domain_2 --value=""
+ynh_app_setting_set --app="$app" --key=webhook_key_2 --value=""
+ynh_app_setting_set --app="$app" --key=domain_3 --value=""
+ynh_app_setting_set --app="$app" --key=webhook_key_3 --value=""
+ynh_app_setting_set --app="$app" --key=domain_4 --value=""
+ynh_app_setting_set --app="$app" --key=webhook_key_4 --value=""
+ynh_app_setting_set --app="$app" --key=domain_5 --value=""
+ynh_app_setting_set --app="$app" --key=webhook_key_5 --value=""
 
 #=================================================
 # GENERATE DOMAIN KEYS ENV FILE
