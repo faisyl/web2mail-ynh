@@ -26,6 +26,11 @@ if [ -z "$current_skip_verify" ]; then
 fi
 
 #=================================================
+# GENERATE DOMAIN KEYS ENV FILE
+#=================================================
+generate_domain_keys_env
+
+#=================================================
 # STOP SYSTEMD SERVICE
 #=================================================
 ynh_script_progression --message="Stopping $app's systemd service..." --weight=1
