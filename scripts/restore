@@ -1,7 +1,6 @@
 #!/bin/bash
 
 source /usr/share/yunohost/helpers
-source _common.sh
 
 #=================================================
 # RESTORE THE APP MAIN DIR

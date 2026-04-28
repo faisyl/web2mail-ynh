@@ -1,7 +1,6 @@
 #!/bin/bash
 
 source /usr/share/yunohost/helpers
-source _common.sh
 
 #=================================================
 # DECLARE DATA AND CONF FILES TO BACKUP
