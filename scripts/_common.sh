@@ -48,6 +48,25 @@ download_app_source() {
     :
 }
 
+# Writes DOMAIN_N/WEBHOOK_KEY_N pairs to $data_dir/domain-keys.env from
+# the domain_1..5 / webhook_key_1..5 app settings. Stops at the first
+# empty domain slot so the binary's contiguous-scan assumption holds.
+generate_domain_keys_env() {
+    local env_file="$data_dir/domain-keys.env"
+    : > "$env_file"
+    local i
+    for i in 1 2 3 4 5; do
+        local domain
+        domain=$(ynh_app_setting_get --app="$app" --key="domain_$i")
+        [ -z "$domain" ] && break
+        local key
+        key=$(ynh_app_setting_get --app="$app" --key="webhook_key_$i")
+        printf 'DOMAIN_%s=%s\nWEBHOOK_KEY_%s=%s\n' "$i" "$domain" "$i" "$key" >> "$env_file"
+    done
+    chmod 600 "$env_file"
+    chown "$app:$app" "$env_file"
+}
+
 #=================================================
 # FUTURE OFFICIAL HELPERS
 #=================================================
