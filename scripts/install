@@ -19,6 +19,11 @@ ynh_app_setting_set --app="$app" --key=smtp_pass --value="$smtp_pass"
 ynh_app_setting_set --app="$app" --key=smtp_skip_verify --value="$smtp_skip_verify"
 
 #=================================================
+# GENERATE DOMAIN KEYS ENV FILE
+#=================================================
+generate_domain_keys_env
+
+#=================================================
 # VERIFY POSTFIX IS INSTALLED
 #=================================================
 ynh_script_progression --message="Verifying Postfix installation..." --weight=1
