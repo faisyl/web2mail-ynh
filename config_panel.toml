@@ -1,0 +1,77 @@
+version = "1.0"
+
+[main]
+name = "Webhook Domains"
+
+    [main.extra_domains]
+    name = "Additional domains"
+
+        [main.extra_domains.domain_1]
+        ask.en = "Domain 1"
+        type = "string"
+        optional = true
+        default = ""
+        bind = "settings"
+
+        [main.extra_domains.webhook_key_1]
+        ask.en = "HMAC key for domain 1 (leave empty to skip verification)"
+        type = "password"
+        optional = true
+        default = ""
+        bind = "settings"
+
+        [main.extra_domains.domain_2]
+        ask.en = "Domain 2"
+        type = "string"
+        optional = true
+        default = ""
+        bind = "settings"
+
+        [main.extra_domains.webhook_key_2]
+        ask.en = "HMAC key for domain 2 (leave empty to skip verification)"
+        type = "password"
+        optional = true
+        default = ""
+        bind = "settings"
+
+        [main.extra_domains.domain_3]
+        ask.en = "Domain 3"
+        type = "string"
+        optional = true
+        default = ""
+        bind = "settings"
+
+        [main.extra_domains.webhook_key_3]
+        ask.en = "HMAC key for domain 3 (leave empty to skip verification)"
+        type = "password"
+        optional = true
+        default = ""
+        bind = "settings"
+
+        [main.extra_domains.domain_4]
+        ask.en = "Domain 4"
+        type = "string"
+        optional = true
+        default = ""
+        bind = "settings"
+
+        [main.extra_domains.webhook_key_4]
+        ask.en = "HMAC key for domain 4 (leave empty to skip verification)"
+        type = "password"
+        optional = true
+        default = ""
+        bind = "settings"
+
+        [main.extra_domains.domain_5]
+        ask.en = "Domain 5"
+        type = "string"
+        optional = true
+        default = ""
+        bind = "settings"
+
+        [main.extra_domains.webhook_key_5]
+        ask.en = "HMAC key for domain 5 (leave empty to skip verification)"
+        type = "password"
+        optional = true
+        default = ""
+        bind = "settings"
