@@ -1,0 +1,11 @@
+#!/bin/bash
+
+source /usr/share/yunohost/helpers
+source _common.sh
+
+ynh_app_config_apply() {
+    generate_domain_keys_env
+    ynh_systemctl --service="$app" --action="restart" --log_path="/var/log/$app/$app.log"
+}
+
+ynh_app_config_run $1
